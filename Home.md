@@ -1,0 +1,1 @@
+Welcome to the PS1 Bedroom wiki.
